@@ -12,6 +12,7 @@
 
 
 `Reviews`
+
 | col         | data type | details  |
 |-------------|-----------|----------|
 | user_id     | integer   | not null |
