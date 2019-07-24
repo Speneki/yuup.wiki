@@ -1,4 +1,4 @@
-`## User`
+`**User**`
 
 | col             | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -11,7 +11,7 @@
 | updated_at      | datetime  | not null                  |
 
 
-`## Reviews`
+`**Reviews**`
 
 | col         | data type | details  |
 |-------------|-----------|----------|
