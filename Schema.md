@@ -1,7 +1,7 @@
 ## User
 
 | col             | data type | details                   |
-|-----------------|-----------|---------------------------|
+|-----------------|-|---------------------------|
 | id              | int       | not null, primary key     |
 | username        | string    | not null, indexed, unique |
 | email           | string    | not null, indexed, unique |
@@ -13,7 +13,7 @@
 ## Restaurants
 
 | col        | data type | details     |
-|------------|------------|-------------|
+|------------|-----------|-------------|
 | user_id    | integer   | null: false |
 | name       | string    | null: false |
 | address    | string    | null: false |
