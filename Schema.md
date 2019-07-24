@@ -1,7 +1,7 @@
 ## User
 
 | col             | data type | details                   |
-|-----------------|-|---------------------------|
+|-----------------|-----------|---------------------------|
 | id              | int       | not null, primary key     |
 | username        | string    | not null, indexed, unique |
 | email           | string    | not null, indexed, unique |
