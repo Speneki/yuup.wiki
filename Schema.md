@@ -10,6 +10,17 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
+## Restaurants
+
+| col        | data type | details     |
+|------------|-----------|-------------|
+| user_id    | integer   | null: false |
+| name       | string    | null: false |
+| address    | string    | null: false |
+| hours      | string    | null: false |
+| price      | integer   | null: false |
+| created_at | datetime  |             |
+| updated_at | datetime  |             |
 
 ## Reviews
 
