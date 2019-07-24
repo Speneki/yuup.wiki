@@ -6,11 +6,11 @@
 ### 3. Hosting on Heroku
 
 ### 4. Business Page
-Reviews
-Style
-Adequate styling
-Smooth, bug-free navigation
-Adequate and appropriate seeds to demonstrate the feature
+ - Reviews
+ - Style
+ - Adequate styling
+ - Smooth, bug-free navigation
+ - Adequate and appropriate seeds to demonstrate the feature
 
 ### 5. Search / filters
 Adequate styling
