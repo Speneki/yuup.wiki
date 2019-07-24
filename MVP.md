@@ -1,28 +1,28 @@
-# 1. New account creation
+### 1. New account creation
  login, and guest/demo login
 
-# 2. A production README
+### 2. A production README
 
-# 3. Hosting on Heroku
+### 3. Hosting on Heroku
 
-# 4. Business Page
+### 4. Business Page
 Reviews
 Style
 Adequate styling
 Smooth, bug-free navigation
 Adequate and appropriate seeds to demonstrate the feature
 
-# 5. Search / filters
+### 5. Search / filters
 Adequate styling
 Smooth, bug-free navigation
 Adequate and appropriate seeds to demonstrate the feature
 
-# 6. Reviews / ratings
+### 6. Reviews / ratings
 Adequate styling
 Smooth, bug-free navigation
 Adequate and appropriate seeds to demonstrate the feature
 
-# 7. Map
+### 7. Map
 Adequate styling
 Smooth, bug-free navigation
 Adequate and appropriate seeds to demonstrate the feature
