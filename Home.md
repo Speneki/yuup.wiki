@@ -21,6 +21,8 @@ Welcome to the Yuup wiki!
 
 ### 4. Business Page
 
+- Reviews
+- Style
 - Adequate styling
 - Smooth, bug-free navigation
 - Adequate and appropriate seeds to demonstrate the feature
