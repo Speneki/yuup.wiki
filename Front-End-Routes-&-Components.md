@@ -22,6 +22,6 @@
   * `Session Form`
     * Submit will link to a logged in home page
 
-* `/users/show/
+* `/users/show/`
   * `profile`
     * This page will show a users profile, mixed with their reviews, photo and location
