@@ -1,4 +1,4 @@
-Welcome to the lilDocs wiki!
+Welcome to the Yuup wiki!
 
 [Yuup](#)
 * [MVP List](https://github.com/Speneki/yuup/wiki/MVP)
