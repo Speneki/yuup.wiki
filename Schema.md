@@ -3,18 +3,18 @@
 | col             | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | int       | not null, primary key     |
-| username        | string    | not null, indexed, unique |
+| first Name      | string    | not null                  |
+| last Name       | string    | not null                  |
 | email           | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-index on `username, unique:true`
 index on `email, unique: true`
 index on `session_token, unique:true`
 
-## Restaurants
+## Shops
 
 | col        | data type | details     |
 |------------|-----------|-------------|
