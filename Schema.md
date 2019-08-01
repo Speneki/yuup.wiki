@@ -19,9 +19,12 @@ index on `session_token, unique:true`
 | col        | data type | details     |
 |------------|-----------|-------------|
 | user_id    | integer   | null: false |
-| name       | string    | null: false |
+| shop_name  | string    | null: false |
 | address    | string    | null: false |
-| hours      | string    | null: false |
+| longitude  | float     | null: false |
+| latitude   | float     | null: false |
+| number     | integer   | null: false |
+| website    | string    | null: false |
 | price      | integer   | null: false |
 | created_at | datetime  |             |
 | updated_at | datetime  |             |
