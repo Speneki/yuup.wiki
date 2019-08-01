@@ -18,7 +18,6 @@ index on `session_token, unique:true`
 
 | col        | data type | details     |
 |------------|-----------|-------------|
-| user_id    | integer   | null: false |
 | shop_name  | string    | null: false |
 | address    | string    | null: false |
 | longitude  | float     | null: false |
